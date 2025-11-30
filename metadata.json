@@ -1,0 +1,5 @@
+{
+  "name": "Veritas AI - Fake Image Detector",
+  "description": "An advanced AI-powered forensic tool that evaluates image authenticity using simulated analysis from CNN, EfficientNet, and Vision Transformer architectures.",
+  "requestFramePermissions": []
+}
